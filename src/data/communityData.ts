@@ -119,7 +119,7 @@ export const COMMUNITY_CONTACT = {
   emailHref: 'mailto:mumbai.beatbox.hub@gmail.com',
   instagramHandle: '@mumbai.beatbox.hub',
   discord: 'https://discord.gg/9ftX9HzFKr',
-  whatsappGroup: 'https://chat.whatsapp.com/EkNK2AVQnQ6E1ZsgUtbULS',
+  whatsappGroup: 'https://chat.whatsapp.com/F8Jk4c2vt9I3OFvaFlacm6',
   youtube: 'https://www.youtube.com/@mumbaibeatboxhub',
   instagram: 'https://www.instagram.com/mumbai.beatbox.hub?stkn=MWpoNmY4Nnhtb3lwNw==',
   phone: '+91 72086 85628',
